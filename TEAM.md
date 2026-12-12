@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 | 2 | Vũ Văn Long | 2A202603312 | longvu16082k4@gmail.com | 3–7 | Giữ guideline (`QUYET_DINH.md`) |
 | 3 | Trần Nguyễn Hữu Phúc | 2A202603303 | hhuuphucc@gmail.com | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
 | 4 | Đỗ Trung Hiếu | 2A202603340 | kudokdh2308@gmail.com | 11–16 | QC (`KIEM_CHEO.md`) |
-| 5 | Nguyễn Đình Phú | 2A202603333 | nguyendinhphu2004@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm |
+| 5 | Nguyễn Đình Phú | 2A202603333 | nguyendinhphu200@gmail.com | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm |
 
 ## Cá nhân
 

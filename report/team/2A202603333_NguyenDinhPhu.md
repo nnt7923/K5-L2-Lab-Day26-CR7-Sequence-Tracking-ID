@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Đình Phú
 - MSSV: 2A202603333
-- Email: nguyendinhphu2004@gmail.com
+- Email: nguyendinhphu200@gmail.com
 - STT trong nhóm (khớp `<số>.json`): 5
 - Khúc phụ trách (frame): 16–24
 - Vai trò trong nhóm: Kiểm hướng & kích thước, viết báo cáo nhóm
