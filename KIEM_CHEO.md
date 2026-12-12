@@ -17,3 +17,13 @@
 | 1 | Hiếu tự rà (4) | 11–14 | Car đỗ sau Mercedes bên trái, tâm khoảng (31,6; 6,3) | Thiếu khối. Long và Phú gán ở f12, có 73–86 điểm và thấy trong ảnh (xe đen sau Mercedes) → gán bổ sung f11–14 (f15 chỉ còn khoảng 6 điểm) | đã sửa: gán Car ở f11–14 (53–86 điểm, kích thước 4,1 × 1,76 × 1,32 như Phú, `occlusion = 1`); f15 không gán |
 | 1 | Hiếu tự rà (4) | 15 | Pedestrian xa ở trạm xe buýt, khoảng (50,1; −5,9) | Bắt đầu vào ngưỡng 40 m (≈ 39,5 m) với khoảng 11 điểm. Mở point cloud xem lại, đủ 10 điểm thì gán bổ sung | đã sửa: người ở (50,0; −6,0) có 15 điểm → gán bổ sung ở f15 (`uncertain = có` như Phú); người thứ hai chỉ 6 điểm nên không gán |
 | 1 | Hiếu (4) → Phú (5) | 20–24 | Pedestrian thứ hai xa bên trái, tâm (45,70; 9,66) ở f20 → (46,37; 9,13) ở f24 | Người này đi chéo: qua f20–24, x tăng 0,63 m và y giảm 0,60 m (theo cả tâm khối lẫn tâm đám điểm), tức hướng khoảng −44°. Khối đang đặt −90°, lệch khoảng 45° (quá ngưỡng 15°). Theo QUYET_DINH mục 8, đặt yaw ≈ −45° (−0,77 rad) ở f20–24 | chưa |
+| 1 | Long (2) → Phúc (3), frame gối | 7 | Car đỗ (31,7; 6,3) | Chỉ có 8–9 điểm LiDAR (< 10) → xóa. Long cũng đã xóa bên mình | chưa |
+| 1 | Long (2) → Phúc (3), frame gối | 7 | Van (35,3; 3,5) | Phúc để 5,19 × 2,13 × 2,18, Long để 4,40 × 2,01 × 1,98: dài lệch 18% (> 15%). Hai người thống nhất một kích thước | chưa |
+| 1 | Long (2) → Phúc (3), frame gối | 7 | 3 Pedestrian xa (x ≈ 33,5) và 2 Pedestrian bên trái (22,6; 8,0) và (22,6; 8,7) | Phúc để 0,85 × 0,60, Long để 0,44–0,62: lệch quá 15%. Phúc chỉnh cho ôm theo đám điểm | chưa |
+| 1 | Long (2) → Phúc (3) | 9 | Pedestrian (22,0; −9,2) | Chỉ có 3 điểm LiDAR (< 10) → xóa | chưa |
+| 1 | Long (2) → Phúc (3) | 7 | Pedestrian (21,4; −9,2) | Đáy lơ lửng khoảng 0,2 m trên mặt đường. Hạ khối xuống cho đáy chạm đường | chưa |
+| 1 | Long (2) → Phúc (3) | 11 | Car (23,7; 6,0), Car (31,8; 6,3), Van (31,4; 3,5) | Đang để `truncated = có` nhưng các xe nằm giữa ảnh, không bị cắt mép → đổi thành `không` (QUYET_DINH mục 10) | chưa |
+| 1 | Long (2) → Phúc (3) | 7–11 | Van và Cyclist | Kích thước đổi giữa các frame (Van dài 4,41–5,19 m; Cyclist cao 1,66–1,94 m). Chốt một kích thước cho mỗi vật | chưa |
+| 1 | Long (2) → Phúc (3) | 7–11 | Pedestrian | Nhiều khối dùng kích thước có sẵn 0,60 × 0,60 × 1,75, chưa ôm theo đám điểm; chiều cao cùng một người đổi giữa các frame (1,75 → 1,94). Chỉnh cho ôm theo điểm và giữ một kích thước cho mỗi người | chưa |
+| 1 | Long (2) ↔ Phúc (3), frame gối | 6–7 | Car đỗ (31,6; 6,3) bên Long | Dưới 10 điểm LiDAR → xóa | đã sửa (Long, 757f0a3): đã xóa ở f6–7. Hiếu đã kiểm |
+| 1 | Long (2) tự rà | 4 | Pedestrian (20,8; −9,2) | Chỉ có 4 điểm LiDAR (< 10) → xóa | đã sửa (Long, 757f0a3): đã xóa. Hiếu đã kiểm |
