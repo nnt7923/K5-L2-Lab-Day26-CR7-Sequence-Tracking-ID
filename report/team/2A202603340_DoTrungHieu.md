@@ -4,7 +4,7 @@
 
 - Họ tên: Đỗ Trung Hiếu
 - MSSV: 2A202603340
-- Email: (bổ sung)
+- Email: kudokdh2308@gmail.com
 - STT trong nhóm (khớp `<số>.json`): 4
 - Khúc phụ trách (frame): 11–16
 - Vai trò trong nhóm: QC (`KIEM_CHEO.md`)
