@@ -4,7 +4,7 @@
 
 - Họ tên: Trần Nguyễn Hữu Phúc
 - MSSV: 2A202603303
-- Email GitHub: 148366328+hhuuphucc@users.noreply.github.com
+- Email: hhuuphucc@gmail.com
 - STT trong nhóm: 3
 - Khúc phụ trách (frame): 7–11
 - Vai trò trong nhóm: Giữ sổ ID (`SO_ID.csv`)
