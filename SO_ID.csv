@@ -5,16 +5,18 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 4,Pedestrian,nhom 5 nguoi - nguoi thu 4 (y -6.0),0,3,1
 5,Pedestrian,nhom 5 nguoi - nguoi trong cung (y -5.0),0,3,1
 6,Pedestrian,nguoi di bo le phia sau nhom 5 nguoi (19.6 -9.2),0,3,1
-7,Pedestrian,nguoi di bo ben trai xe (20.6 7.9),0,3,1
-8,Pedestrian,nguoi di bo ben trai xe canh gid 7 (20.8 8.6),0,3,1
-9,Pedestrian,nhom 3 nguoi o xa di ve phia xe (35.9 -3.8),0,3,1
-10,Pedestrian,nhom 3 nguoi o xa (36.0 -4.6),0,3,1
-11,Pedestrian,nhom 3 nguoi o xa (36.0 -5.3),0,3,1
+7,Pedestrian,nguoi di bo ben trai xe (20.6 7.9),0,19,1
+8,Pedestrian,nguoi di bo ben trai xe canh gid 7 (20.8 8.6),0,17,1
+9,Pedestrian,nhom 3 nguoi o xa di ve phia xe (35.9 -3.8),0,24,1
+10,Pedestrian,nhom 3 nguoi o xa (36.0 -4.6),0,24,1
+11,Pedestrian,nhom 3 nguoi o xa (36.0 -5.3),0,24,1
 12,Cyclist,nguoi dap xe di nguoc chieu (30.1 4.2 o f0),0,3,1
 13,Car,xe do gan ben trai (15.6 6.1),0,3,1
-14,Car,xe do ben trai thu 2 (23.8 6.2),0,3,1
-15,Car,xe do ben trai thu 3 sau Mercedes (31.8 6.3),0,3,1
-16,Car,xe do o xa ben trai (37.1 6.7) bi che tu f2,0,1,1
-17,Van,van chay nguoc chieu (39.3 3.5 o f2),2,3,1
-18,Pedestrian,nguoi o tram xe buyt xa ben phai (50.0 -6.0 o f15),15,16,4
-19,Pedestrian,nguoi thu 2 o tram xe buyt (49.8 -6.55 o f16),16,16,4
+14,Car,xe do ben trai thu 2 (23.8 6.2),0,19,1
+15,Car,xe do ben trai thu 3 sau Mercedes (31.8 6.3),0,24,1
+16,Car,xe do o xa ben trai (38.2 6.65 o f0) sau xe gid 15,0,24,1
+17,Van,van chay nguoc chieu (39.3 3.5 o f2),2,22,1
+18,Pedestrian,nguoi o tram xe buyt xa ben phai (50.0 -6.0 o f15),15,24,4
+19,Pedestrian,nguoi thu 2 o tram xe buyt (49.8 -6.55 o f16),16,23,4
+20,Pedestrian,nguoi di bo sau xe xa ben trai (45.05 8.45 o f19),19,24,5
+21,Pedestrian,nguoi dung canh gid 20 (45.7 9.66 o f20),20,24,5
