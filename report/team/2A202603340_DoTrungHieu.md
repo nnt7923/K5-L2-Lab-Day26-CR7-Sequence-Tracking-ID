@@ -12,7 +12,7 @@
 ## 2. Phần việc phụ trách
 
 - Gán cuboid Phase 1 cho khúc frame 11–16, gồm cả 2 frame gối: frame 11 (với Phúc) và frame 16 (với Phú).
-- Giữ biên bản kiểm chéo `KIEM_CHEO.md`. Kiểm khúc của Phú (frame 16–24), tự rà khúc của mình, rồi theo dõi trạng thái "Đã sửa" của từng lỗi.
+- Giữ biên bản kiểm chéo `KIEM_CHEO.md` cho cả nhóm. Kiểm khúc của Phú (frame 16–24) và Long (frame 3–7), tự rà khúc của mình, kiểm lại từng bản sửa rồi cập nhật trạng thái "Đã sửa".
 - Phase 2: gộp Track và điền `gid` cho khúc 11–16, nhận `gid` từ Phúc ở frame 11 và bàn giao cho Phú ở frame 16.
 
 ## 3. Đóng góp cụ thể
@@ -33,18 +33,20 @@
   - **Hạn chế của bản gốc.** Bản gốc dựa vào LiDAR, chưa đối chiếu đủ với ảnh camera. Vì vậy nó còn gán vật đã ra khỏi khung ảnh và thiếu vài vật có trong ảnh (xem phần tự rà bên dưới).
 
 - **Kiểm chéo & sửa lỗi:**
-  - Ghi 15 dòng trong `KIEM_CHEO.md`:
-    - 5 dòng kiểm khúc của Phú: khối dưới 10 điểm, khối lơ lửng, hướng người đi bộ.
-    - 4 dòng so frame gối 16 với Phú.
-    - 6 dòng tự rà khúc của mình.
-  - Sửa khúc của mình theo biên bản (commit `d5d4925`), bản sửa còn 66 khối:
+  - **Giữ biên bản `KIEM_CHEO.md` cho cả nhóm** (50 dòng tính đến lúc viết). Ngoài các dòng của mình, mình ghi giúp kết quả kiểm khúc Long → Phúc (10 dòng) và dòng Phase 2 của Trường, rồi cập nhật cột "Đã sửa" sau mỗi lần có bản sửa mới.
+  - **Các dòng mình phát hiện hoặc liên quan đến khúc của mình (28 dòng):**
+    - Kiểm khúc của Phú (f16–24), 5 dòng: khối dưới 10 điểm, khối lơ lửng, hướng người đi bộ. 3 dòng đã sửa, 1 dòng sửa một phần, còn 1 lỗi hướng (người thứ hai ở x ≈ 45, f20–24, đi chéo khoảng −44° nhưng khối để −90°) chờ Phú.
+    - Frame gối 16 với Phú, 4 dòng: đều đã sửa.
+    - Tự rà khúc của mình, 6 dòng: đều đã sửa.
+    - Frame gối 11 với Phúc, 8 dòng lệch kích thước quá 15%: chốt theo kích thước của mình. 6 dòng đã sửa, 2 dòng sửa một phần (Cyclist chưa dùng kích thước đã chốt, 1 người đi bộ còn lệch dài 0,23 m).
+    - Kiểm khúc của Long (f3–7), 4 dòng: kích thước người đi bộ và Cyclist chuyển sang Phase 2 theo đề nghị của Long. Chiều cao người đi bộ và Car x ≈ 31,8 vẫn chưa sửa, dù 2 dòng này sửa ngay được mà không làm lệch frame 7.
+    - Kiểm lại bản sửa của Phúc, 1 dòng mới: 2 người đi bộ lệch dài quá 0,2 m giữa các frame, đã sửa.
+  - **Sửa khúc của mình theo biên bản** (commit `d5d4925`), bản sửa còn 66 khối:
     - Xóa 32 khối không thấy trong ảnh camera (QUYET_DINH mục 9).
     - Gán bổ sung 8 khối: Car ở x ≈ 31,6 cho f11–14; 2 người ở trạm xe buýt và Car bị che ở f16; 1 người ở trạm xe buýt ở f15. Người thứ hai ở trạm xe buýt f15 chỉ có 6 điểm nên không gán.
     - Sửa `truncated` cho 7 khối bị cắt ở mép ảnh (QUYET_DINH mục 10).
-  - Kiểm bản sửa của Phú (`62f9256`) trên point cloud (commit `d956879`):
-    - Xác nhận 5 dòng đã sửa: đáy chạm đường, lệch ≤ 0,02 m; dài/rộng ở frame gối đã khớp.
-    - Phát hiện thêm lỗi hướng: người thứ hai ở x ≈ 45 (f20–24) đi chéo khoảng −44° nhưng khối để −90°. Đã ghi dòng mới và báo Phú.
-  - Tình trạng: 14/15 lỗi đã sửa, còn 1 lỗi chờ Phú sửa.
+  - **Kiểm từng bản sửa trên point cloud** trước khi ghi "đã sửa": đếm điểm trong khối, đo đáy khối so với mặt đường, so kích thước giữa các frame và ở frame gối. Đã kiểm các bản sửa: Phú `62f9256`, Long `757f0a3`, Phúc `8b62727` và `5635df0`. Ví dụ ở bản `5635df0`, ghép cả nhóm đã hết lỗi lệch 15%, nhưng mình vẫn phát hiện Cyclist chỉ được chỉnh cho lọt ngưỡng ở hai đầu chứ chưa theo kích thước đã chốt.
+  - **Kết quả Phase 1 của nhóm:** ghép 297 khối, 0 chỗ lệch ở frame gối; `tools/kiem_tra.py --phase 1` đạt, 0 lỗi.
 
 - **Phase 2 (tracking & `gid`):**
   - **Cách làm.** Tạo task `P2` trên CVAT từ bản Phase 1 đã sửa của khúc 11–16 (tạo từ bản backup khúc của mình, vì lúc đó `nhom_p1.zip` chưa ghép được do còn thiếu `1.json`). Các khối được gộp thành Track với sự hỗ trợ của trợ lý AI (Claude): script nối khối của cùng một vật qua các frame theo vị trí (sau khi bù độ lệch tọa độ ở f15–16), rồi ghi vào CVAT.
@@ -63,7 +65,7 @@
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`.
 - Bản sau sửa: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`.
-- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú), `7e0a9bf` (chốt kích thước Van và chiều cao người `gid` 11), `3d691a4` (Phase 2 khúc 11–16 và `gid` 18–19). Sổ `SO_ID.csv`, `QUYET_DINH.md` mục 14–15.
+- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú), `95e88f1`, `66b15b2`, `61b517d` (ghi và kiểm bản sửa của Phúc), `9964ff5` (11 chỗ lệch ở frame gối và kiểm khúc Long), `7a76d8b` (cập nhật dòng khúc Long), `7e0a9bf` (chốt kích thước Van và chiều cao người `gid` 11), `3d691a4` (Phase 2 khúc 11–16 và `gid` 18–19). Sổ `SO_ID.csv`, `QUYET_DINH.md` mục 14–15.
 
 ## 5. Tự đánh giá và bài học rút ra
 
