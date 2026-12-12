@@ -16,3 +16,5 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Car,xe do ben trai thu 3 sau Mercedes (31.8 6.3),0,3,1
 16,Car,xe do o xa ben trai (37.1 6.7) bi che tu f2,0,1,1
 17,Van,van chay nguoc chieu (39.3 3.5 o f2),2,3,1
+18,Pedestrian,nguoi o tram xe buyt xa ben phai (50.0 -6.0 o f15),15,16,4
+19,Pedestrian,nguoi thu 2 o tram xe buyt (49.8 -6.55 o f16),16,16,4

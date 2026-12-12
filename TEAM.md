@@ -49,5 +49,5 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/` (tệp `MS
 ### Nguyễn Đình Phú - 2A202603333
 
 - **STT & khúc phụ trách:** 5 · frame 16–24
-- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước, viết báo cáo nhóm; (bổ sung sau khi làm)
+- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước, viết báo cáo nhóm; gán cuboid và Track frame 16–24 (83 khối, 13 Track và 1 khối đơn), gán hiệu chỉnh frame 0 và 12
 - **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
