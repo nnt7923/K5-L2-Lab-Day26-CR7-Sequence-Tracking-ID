@@ -17,7 +17,9 @@
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** (bổ sung)
+- **Hiệu chỉnh (frame 0 và 12):**
+  - Mình **không có bản gán độc lập frame 0** trong buổi hiệu chỉnh: file của mình chỉ có khúc 11–16, không có khối nào ở frame 0. Các quy ước chốt từ buổi hiệu chỉnh (QUYET_DINH mục 5–13: không gán xe buýt, mốc 40 m đo từ xe ghi hình đến tâm vật, hướng người đi bộ theo di chuyển, chỉ gán vật thấy trong ảnh, `truncated`, xe đỗ giữ nguyên kích thước) mình áp dụng khi gán và khi sửa Phase 1.
+  - **Frame 12** nằm trong khúc của mình nên được gán trong Phase 1. Đối chiếu sau với bản hiệu chỉnh frame 12 của 4 bạn: bản sửa của mình có 12 vật (7 Pedestrian, 3 Car, 1 Van, 1 Cyclist), khớp đúng số vật, lớp và vị trí với Phúc và Phú. Long gán thêm 1 người ở xa (49,0; 2,4). Trường gán thêm 3 người lề phải đã ra khỏi khung ảnh và 2 Car (29,7; 6,3), (37,1; 6,7), nhưng thiếu Car sau Mercedes (31,6; 6,5).
 
 - **Phase 1 (cuboid):**
   - **Cách làm.** Các khối được tạo với sự hỗ trợ của trợ lý AI (Claude) bằng script phân tích point cloud, rồi ghi vào CVAT. Script làm các việc sau:
@@ -46,6 +48,8 @@
     - Gán bổ sung 8 khối: Car ở x ≈ 31,6 cho f11–14; 2 người ở trạm xe buýt và Car bị che ở f16; 1 người ở trạm xe buýt ở f15. Người thứ hai ở trạm xe buýt f15 chỉ có 6 điểm nên không gán.
     - Sửa `truncated` cho 7 khối bị cắt ở mép ảnh (QUYET_DINH mục 10).
   - **Kiểm từng bản sửa trên point cloud** trước khi ghi "đã sửa": đếm điểm trong khối, đo đáy khối so với mặt đường, so kích thước giữa các frame và ở frame gối. Đã kiểm các bản sửa: Phú `62f9256`, Long `757f0a3`, Phúc `8b62727` và `5635df0`. Ví dụ ở bản `5635df0`, ghép cả nhóm đã hết lỗi lệch 15%, nhưng mình vẫn phát hiện Cyclist chỉ được chỉnh cho lọt ngưỡng ở hai đầu chứ chưa theo kích thước đã chốt.
+  - **Kiểm bản sửa của Trường** (`5640b89`, sửa trên `nop_bai/p2/1.json`) theo 8 dòng Phú ghi: 7 dòng đã sửa đúng, dòng Van ở f1 "không sửa" kèm lý do của Trường. Mình thêm 1 dòng Phase 2 vì Trường còn để gid 11 cao 1,67 (nhóm đã chốt 1,86) và gid 7 là 0,45 × 0,52 × 1,66 (các khúc sau dùng 0,45 × 0,50 × 1,61).
+  - **Frame gối 16 ở Phase 2:** so `p2/4.json` của mình với `p2/5.json` của Phú, cả 11 vật trùng `gid`, vị trí và kích thước.
   - **Kết quả Phase 1 của nhóm:** ghép 297 khối, 0 chỗ lệch ở frame gối; `tools/kiem_tra.py --phase 1` đạt, 0 lỗi.
 
 - **Phase 2 (tracking & `gid`):**
@@ -65,7 +69,7 @@
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`.
 - Bản sau sửa: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`.
-- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú), `95e88f1`, `66b15b2`, `61b517d` (ghi và kiểm bản sửa của Phúc), `9964ff5` (11 chỗ lệch ở frame gối và kiểm khúc Long), `7a76d8b` (cập nhật dòng khúc Long), `7e0a9bf` (chốt kích thước Van và chiều cao người `gid` 11), `3d691a4` (Phase 2 khúc 11–16 và `gid` 18–19). Sổ `SO_ID.csv`, `QUYET_DINH.md` mục 14–15.
+- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú), `95e88f1`, `66b15b2`, `61b517d` (ghi và kiểm bản sửa của Phúc), `9964ff5` (11 chỗ lệch ở frame gối và kiểm khúc Long), `7a76d8b` (cập nhật dòng khúc Long), `7e0a9bf` (chốt kích thước Van và chiều cao người `gid` 11), `3d691a4` (Phase 2 khúc 11–16 và `gid` 18–19), `60f06d9` (kiểm bản sửa của Trường). Sổ `SO_ID.csv`, `QUYET_DINH.md` mục 14–15.
 
 ## 5. Tự đánh giá và bài học rút ra
 
