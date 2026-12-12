@@ -2,35 +2,52 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: CR7
+- Lớp / Level: L2
+- Repo nhóm: `K5-L2-Lab-Day26-CR7-Sequence-Tracking-ID` — https://github.com/nnt7923/K5-L2-Lab-Day26-CR7-Sequence-Tracking-ID
 
 ## Thành viên
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
+Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.json` … `5.json` và khúc frame (nhóm 5 người) theo [PHOI_HOP.md](PHOI_HOP.md).
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+| 1 | Ngô Ngọc Trường | 2A202603329 | — | 0–3 | Trưởng nhóm |
+| 2 | Vũ Văn Long | 2A202603312 | — | 3–7 | Giữ guideline (`QUYET_DINH.md`) |
+| 3 | Trần Nguyễn Hữu Phúc | 2A202603303 | — | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
+| 4 | Đỗ Trung Hiếu | 2A202603340 | — | 11–16 | QC (`KIEM_CHEO.md`) |
+| 5 | Nguyễn Đình Phú | 2A202603333 | — | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm |
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Báo cáo riêng của từng thành viên nằm trong `report/team/` (tệp `MSSV_HoTen.md` của mỗi người).
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### Ngô Ngọc Trường - 2A202603329
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** 1 · frame 0–3
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm; (bổ sung sau khi làm)
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-### <HoVaTen>-<MSSV>
+### Vũ Văn Long - 2A202603312
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** 2 · frame 3–7
+- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`); (bổ sung sau khi làm)
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Trần Nguyễn Hữu Phúc - 2A202603303
+
+- **STT & khúc phụ trách:** 3 · frame 7–11
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`); (bổ sung sau khi làm)
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Đỗ Trung Hiếu - 2A202603340
+
+- **STT & khúc phụ trách:** 4 · frame 11–16
+- **Vai trò & phần việc cụ thể:** QC (`KIEM_CHEO.md`); (bổ sung sau khi làm)
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Nguyễn Đình Phú - 2A202603333
+
+- **STT & khúc phụ trách:** 5 · frame 16–24
+- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước, viết báo cáo nhóm; (bổ sung sau khi làm)
+- **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
