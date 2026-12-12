@@ -4,21 +4,21 @@
 
 - Họ tên: Ngô Ngọc Trường
 - MSSV: 2A202603329
-- Email: (bổ sung)
+- Email: nntruong79230@gmail.com
 - STT trong nhóm (khớp `<số>.json`): 1
 - Khúc phụ trách (frame): 0–3
 - Vai trò trong nhóm: Trưởng nhóm
 
 ## 2. Phần việc phụ trách
 
-...
+Gán cuboid và tracking khúc frame 0–3. Việc trưởng nhóm: ghép, kiểm chéo.
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** ...
-- **Phase 1 (cuboid):** ...
-- **Kiểm chéo & sửa lỗi:** ...
-- **Phase 2 (tracking & `gid`):** ...
+- **Hiệu chỉnh (frame 0 và 12):** Ca khó: hướng nhóm 5 người, xe không có lớp.
+- **Phase 1 (cuboid):** Gán cuboid khúc frame 0–3.
+- **Kiểm chéo & sửa lỗi:** Frame 3 lệch với Long: bàn với Long rồi chốt, vì phần của tôi có vẻ hơi lệch so với mẫu tôi tham khảo.
+- **Phase 2 (tracking & `gid`):** Sửa lại theo những gì đã chốt và bàn.
 
 ## 4. Bằng chứng
 
@@ -35,4 +35,4 @@
 
 ## 5. Tự đánh giá và bài học rút ra
 
-...
+Tôi gán các shape Car khá ổn. Nếu làm lại, tôi sẽ chốt cùng nhóm trước khi gán.

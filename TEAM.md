@@ -12,7 +12,7 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Ngô Ngọc Trường | 2A202603329 | — | 0–3 | Trưởng nhóm |
+| 1 | Ngô Ngọc Trường | 2A202603329 | nntruong79230@gmail.com | 0–3 | Trưởng nhóm |
 | 2 | Vũ Văn Long | 2A202603312 | — | 3–7 | Giữ guideline (`QUYET_DINH.md`) |
 | 3 | Trần Nguyễn Hữu Phúc | 2A202603303 | — | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
 | 4 | Đỗ Trung Hiếu | 2A202603340 | — | 11–16 | QC (`KIEM_CHEO.md`) |
