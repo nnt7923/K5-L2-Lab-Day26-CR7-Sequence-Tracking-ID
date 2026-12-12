@@ -31,7 +31,7 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/` (tệp `MS
 ### Vũ Văn Long - 2A202603312
 
 - **STT & khúc phụ trách:** 2 · frame 3–7
-- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`); (bổ sung sau khi làm)
+- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`): tổng hợp hiệu chỉnh frame 0 và 12, chốt mục 5–13. Gán cuboid Phase 1 và 16 Track Phase 2 ở frame 3–7 (nhận `gid` ở frame 3 từ Trường, bàn giao ở frame 7 cho Phúc). Kiểm chéo khúc 7–11 của Phúc (8 lỗi, đã sửa hết).
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### Trần Nguyễn Hữu Phúc - 2A202603303
