@@ -13,7 +13,7 @@
 
 - Gán cuboid Phase 1 cho khúc frame 11–16, gồm cả 2 frame gối: frame 11 (với Phúc) và frame 16 (với Phú).
 - Giữ biên bản kiểm chéo `KIEM_CHEO.md`. Kiểm khúc của Phú (frame 16–24), tự rà khúc của mình, rồi theo dõi trạng thái "Đã sửa" của từng lỗi.
-- Phase 2: gộp Track và điền `gid` cho khúc 11–16 (chưa làm, xem mục 3).
+- Phase 2: gộp Track và điền `gid` cho khúc 11–16, nhận `gid` từ Phúc ở frame 11 và bàn giao cho Phú ở frame 16.
 
 ## 3. Đóng góp cụ thể
 
@@ -46,13 +46,24 @@
     - Phát hiện thêm lỗi hướng: người thứ hai ở x ≈ 45 (f20–24) đi chéo khoảng −44° nhưng khối để −90°. Đã ghi dòng mới và báo Phú.
   - Tình trạng: 14/15 lỗi đã sửa, còn 1 lỗi chờ Phú sửa.
 
-- **Phase 2 (tracking & `gid`):** chưa thực hiện tại thời điểm viết báo cáo, sẽ bổ sung sau.
+- **Phase 2 (tracking & `gid`):**
+  - **Cách làm.** Tạo task `P2` trên CVAT từ bản Phase 1 đã sửa của khúc 11–16 (tạo từ bản backup khúc của mình, vì lúc đó `nhom_p1.zip` chưa ghép được do còn thiếu `1.json`). Các khối được gộp thành Track với sự hỗ trợ của trợ lý AI (Claude): script nối khối của cùng một vật qua các frame theo vị trí (sau khi bù độ lệch tọa độ ở f15–16), rồi ghi vào CVAT.
+  - **Kết quả** (`nop_bai/p2/4.json`): 13 Track và 1 khối đơn, đủ 66 khối hiện như Phase 1. Mỗi Track giữ một kích thước ở mọi frame.
+    - **Outside:** Car đỗ gần (`gid` 13) và Cyclist (12) ở f14, người đi bộ lề phải (5) ở f15, khi các vật này ra khỏi khung camera.
+    - **Occluded:** Car sau Mercedes (15) ở f15 chỉ còn 6 điểm LiDAR, nên giữ một Track và đặt keyframe Occluded ở f15. Guideline chỉ nói rõ ca bị che hoàn toàn (0 điểm), ca này cần nhóm xác nhận.
+    - **Khối đơn:** người thứ hai ở trạm xe buýt chỉ có ở f16, vẫn có `gid` để Phú nối tiếp.
+  - **`gid`.** 12 vật ở frame gối 11 nhận `gid` từ Phúc (5–15 và 17), khớp `SO_ID.csv`. Mình cấp mới `gid` 18 (người ở trạm xe buýt, f15–16) và 19 (người thứ hai ở trạm xe buýt, f16), ghi vào `SO_ID.csv`, rồi gửi Phú bảng `gid` ở frame 16.
+  - **Thống nhất kích thước xuyên khúc** để Track không đổi kích thước ở frame gối:
+    - 8 vật ở frame 11 bị lệch quá 15% giữa Phúc và mình: chốt theo kích thước của mình (cố định ở f11–16), Phúc sửa theo.
+    - Van: đo đám điểm ở f11–22 (dài 4,1–4,4 m, rộng 1,8–1,9 m, cao 1,95–2,05 m), đề xuất **4,40 × 1,86 × 2,02** cho cả chuỗi, Phú đồng ý (QUYET_DINH mục 14).
+    - Người đi bộ `gid` 11: Phú phát hiện khối 1,67 m hụt đầu ở f16. Mình đo lại thấy từ f16 đỉnh điểm cao 1,84–1,90 m (ở xa 31–33 m tia LiDAR thưa nên đo thiếu), đổi cả Track thành **1,86 m** (QUYET_DINH mục 15).
+  - **Kiểm tra trước khi nộp.** `goc/4.json` giống hệt `4.json`. `tools/kiem_tra.py --phase 2` không báo lỗi nào về file của mình.
 
 ## 4. Bằng chứng
 
-- Bản gốc cá nhân: `nop_bai/p1/goc/4.json` (Phase 2 chưa có `nop_bai/p2/goc/4.json`).
-- Bản sau sửa: `nop_bai/p1/4.json` (Phase 2 chưa có `nop_bai/p2/4.json`).
-- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú).
+- Bản gốc cá nhân: `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`.
+- Bản sau sửa: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`.
+- Ghi nhận khác: `KIEM_CHEO.md`. Commit `292389c` (cuboid Phase 1), `6818ff2` (kiểm chéo khúc Phú và tự rà), `d5d4925` (sửa theo kiểm chéo), `d956879` (kiểm bản sửa của Phú), `7e0a9bf` (chốt kích thước Van và chiều cao người `gid` 11), `3d691a4` (Phase 2 khúc 11–16 và `gid` 18–19). Sổ `SO_ID.csv`, `QUYET_DINH.md` mục 14–15.
 
 ## 5. Tự đánh giá và bài học rút ra
 
