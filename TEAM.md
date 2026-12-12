@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 | --: | ------ | ---- | ----- | ------------ | ------- |
 | 1 | Ngô Ngọc Trường | 2A202603329 | nntruong79230@gmail.com | 0–3 | Trưởng nhóm |
 | 2 | Vũ Văn Long | 2A202603312 | — | 3–7 | Giữ guideline (`QUYET_DINH.md`) |
-| 3 | Trần Nguyễn Hữu Phúc | 2A202603303 | — | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
+| 3 | Trần Nguyễn Hữu Phúc | 2A202603303 | 148366328+hhuuphucc@users.noreply.github.com | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
 | 4 | Đỗ Trung Hiếu | 2A202603340 | — | 11–16 | QC (`KIEM_CHEO.md`) |
 | 5 | Nguyễn Đình Phú | 2A202603333 | — | 16–24 | Kiểm hướng & kích thước, viết báo cáo nhóm |
 
@@ -37,7 +37,7 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/` (tệp `MS
 ### Trần Nguyễn Hữu Phúc - 2A202603303
 
 - **STT & khúc phụ trách:** 3 · frame 7–11
-- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`); (bổ sung sau khi làm)
+- **Vai trò & phần việc cụ thể:** Gán thử frame 0 và 12, phụ trách 63 cuboid sau kiểm chéo và 14 Track ở frame 7–11. Quản lý 21 `gid` trong `SO_ID.csv`, đối chiếu bàn giao với Long ở frame 7 và Hiếu ở frame 11. [Báo cáo cá nhân](report/team/2A202603303_TranNguyenHuuPhuc.md) ghi chi tiết các bước xử lý tệp.
 - **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### Đỗ Trung Hiếu - 2A202603340
